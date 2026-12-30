@@ -4,3 +4,6 @@ build/
 *.iml
 *.ipr
 *.iws
+
+# AoC Input Files
+src/main/resources/input-day*.txt
